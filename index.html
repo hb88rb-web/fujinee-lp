@@ -3,62 +3,73 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>藤姐 オカマの預かり屋｜言えなかった言葉、アタシに預けなさい。</title>
+<title>藤姐 言い残し預り屋｜言えなかった言葉、アタシに預けなさい。</title>
 <meta name="description" content="言えなかった言葉を預かる辛口オカマ鑑定。預かった分だけ、相手の本音を視て返す。無料鑑定のご案内。">
 <style>
-  :root{--purple:#6b4fa1;--purple-dark:#2e1f4d;--purple-mid:#4a3577;--purple-light:#efe9f7;--ink:#2b2430;--paper:#faf8fc;}
+  :root{--bg:#0d0a14;--bg2:#171126;--purple:#8b6fc7;--purple-deep:#3d2b5c;--gold:#c9a86a;--gold-light:#e6cf9e;--ink:#ece6f5;--muted:#b3a8c9;--line:rgba(201,168,106,.28);}
   *{margin:0;padding:0;box-sizing:border-box;}
-  body{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;background:var(--paper);color:var(--ink);line-height:1.9;font-size:16px;}
-  .wrap{max-width:640px;margin:0 auto;padding:0 20px 72px;}
-  header{text-align:center;padding:72px 16px 56px;background:linear-gradient(180deg,var(--purple-dark),var(--purple-mid) 70%,var(--purple));color:#fff;margin:0 -20px 48px;}
-  header .kicker{font-size:12px;letter-spacing:.4em;opacity:.85;font-family:sans-serif;}
-  header h1{font-size:34px;line-height:1.5;margin:16px 0 8px;font-weight:600;letter-spacing:.08em;}
-  header .sub{font-size:15px;opacity:.92;}
-  header .catch{font-size:21px;margin-top:28px;line-height:1.7;color:#f3e9ff;}
-  section{margin-bottom:52px;}
-  h2{font-size:21px;color:var(--purple-dark);border-bottom:2px solid var(--purple);padding-bottom:8px;margin-bottom:20px;}
-  h2 .en{display:block;font-size:11px;letter-spacing:.32em;color:var(--purple);font-family:sans-serif;margin-bottom:4px;}
-  h3{font-size:17px;color:var(--purple-dark);margin:22px 0 10px;}
-  p{margin-bottom:14px;}
-  .lead{font-size:17px;}
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0;}
-  .card{background:#fff;border:1px solid var(--purple-light);border-top:4px solid var(--purple);border-radius:8px;padding:20px 16px;text-align:center;}
-  .card .t{font-size:18px;color:var(--purple-dark);margin-bottom:6px;}
-  .card .d{font-size:14px;line-height:1.7;}
+  body{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;background:radial-gradient(1200px 600px at 50% -100px,#2a1d47 0%,var(--bg) 60%);color:var(--ink);line-height:2;font-size:16px;}
+  .wrap{max-width:680px;margin:0 auto;padding:0 24px 80px;}
+  header{text-align:center;padding:64px 16px 56px;border:1px solid var(--line);margin:24px -8px 56px;background:linear-gradient(180deg,rgba(61,43,92,.55),rgba(13,10,20,.2));}
+  .emblem{width:96px;height:96px;margin:0 auto 22px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px;color:var(--gold-light);background:radial-gradient(circle at 50% 35%,#3d2b5c,#171126 75%);}
+  header .kicker{font-size:11px;letter-spacing:.42em;color:var(--gold);font-family:sans-serif;}
+  header h1{font-size:42px;letter-spacing:.22em;margin:18px 0 6px;font-weight:600;color:var(--gold-light);text-indent:.22em;}
+  header .sub{font-size:13px;letter-spacing:.3em;color:var(--muted);text-indent:.3em;}
+  .rule{width:120px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:30px auto;position:relative;}
+  .rule::after{content:"◆";position:absolute;left:50%;top:-11px;transform:translateX(-50%);font-size:9px;color:var(--gold);background:transparent;padding:0 6px;}
+  header .catch{font-size:23px;line-height:1.9;letter-spacing:.06em;}
+  .cta{text-align:center;margin-top:36px;}
+  .cta a{display:block;max-width:440px;margin:0 auto;background:linear-gradient(180deg,#7a4fa3,#5b3785);color:#fff;text-decoration:none;font-size:18px;letter-spacing:.08em;padding:20px 16px;border:1px solid var(--gold);box-shadow:0 0 28px rgba(139,111,199,.45);}
+  .cta .note{font-size:12px;color:var(--muted);margin-top:12px;letter-spacing:.08em;}
+  section{margin-bottom:60px;}
+  h2{font-size:22px;font-weight:600;letter-spacing:.1em;margin-bottom:24px;color:#fff;}
+  h2 .en{display:block;font-size:11px;letter-spacing:.38em;color:var(--gold);font-family:sans-serif;margin-bottom:8px;}
+  h3{font-size:17px;color:var(--gold-light);letter-spacing:.1em;margin:28px 0 12px;}
+  p{margin-bottom:16px;}
+  .lead{color:#d9b8e6;}
+  .method{border-top:1px solid var(--line);margin-top:32px;}
+  .method div{padding:20px 4px;border-bottom:1px solid var(--line);}
+  .method .t{color:var(--gold-light);letter-spacing:.14em;font-size:16px;}
+  .method .d{color:var(--muted);font-size:14px;}
   ul{list-style:none;}
-  ul li{background:#fff;border:1px solid var(--purple-light);border-left:4px solid var(--purple);border-radius:6px;padding:14px 16px;margin-bottom:10px;}
-  ul.no li{border-left-color:#b9a8d9;color:#5a5266;}
+  ul li{padding:14px 4px 14px 26px;border-bottom:1px solid rgba(201,168,106,.16);position:relative;}
+  ul li::before{content:"◆";position:absolute;left:2px;top:18px;font-size:9px;color:var(--gold);}
+  ul.no li{color:var(--muted);}
   ol.steps{list-style:none;counter-reset:step;}
-  ol.steps li{background:#fff;border:1px solid var(--purple-light);border-radius:6px;padding:16px 16px 16px 60px;margin-bottom:10px;position:relative;}
-  ol.steps li::before{counter-increment:step;content:counter(step);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--purple);color:#fff;text-align:center;line-height:30px;font-family:sans-serif;font-size:15px;}
-  .faq dt{font-weight:600;color:var(--purple-dark);margin-top:20px;}
-  .faq dd{margin:4px 0 0;}
-  .cta{text-align:center;margin-top:56px;}
-  .cta a{display:block;background:linear-gradient(180deg,#06c755,#05a847);color:#fff;text-decoration:none;font-size:19px;padding:20px 16px;border-radius:10px;box-shadow:0 6px 18px rgba(6,199,85,.35);}
-  .cta .note{font-size:13px;color:#6b6378;margin-top:10px;}
-  footer{text-align:center;font-size:12px;color:#8a8199;margin-top:64px;}
+  ol.steps li{padding:18px 4px 18px 58px;border-bottom:1px solid rgba(201,168,106,.16);position:relative;}
+  ol.steps li::before{counter-increment:step;content:counter(step);position:absolute;left:4px;top:16px;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;color:var(--gold-light);text-align:center;line-height:34px;font-family:sans-serif;}
+  .faq dt{color:var(--gold-light);margin-top:26px;letter-spacing:.06em;}
+  .faq dd{color:var(--ink);margin-top:4px;}
+  .divider{text-align:center;color:var(--gold);font-size:10px;margin:56px 0;}
+  footer{text-align:center;font-size:12px;color:var(--muted);letter-spacing:.2em;margin-top:72px;}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="kicker">FREE READING</div>
+  <div class="emblem">藤</div>
+  <div class="kicker">II NOKOSHI AZUKARIYA</div>
   <h1>藤姐</h1>
-  <div class="sub">オカマの預かり屋</div>
-  <div class="catch">言えなかった言葉、アタシに預けなさい💋</div>
+  <div class="sub">言い残し預り屋</div>
+  <div class="rule"></div>
+  <div class="catch">言えなかった言葉、<br>アタシに預けなさい。</div>
+  <div class="cta">
+    <a href="https://line.me/R/ti/p/@825xdwyy">LINEで無料鑑定を受ける　›</a>
+    <div class="note">生年月日と悩みを送るだけ・お一人様1回</div>
+  </div>
 </header>
 <section>
   <h2><span class="en">FREE READING</span>無料鑑定について</h2>
-  <p class="lead">アタシは、人の言い残しを預かって生きてきた女よ。</p>
-  <p>この世で一番、言い残しを預かってきたのは、アタシ。</p>
+  <p class="lead">アタシは、人の言い残しを預かって生きてきた女よ。<br>この世で一番、言い残しを預かってきたのは、アタシ。</p>
   <p>だから、あんたが何を言えずに抱えてるかも全部見えちゃうの。</p>
   <p>預かった言葉の重さを読んで、その裏側にある相手の本音を視る。この二つを重ねて、あんたの今を視るわ。</p>
   <p>優しいことは言わないわ。</p>
-  <div class="cards">
-    <div class="card"><div class="t">預かった言葉</div><div class="d">言えなかった言葉の重さを読み取る</div></div>
-    <div class="card"><div class="t">その裏側の本音</div><div class="d">相手が言葉にしていない本音を視る</div></div>
+  <div class="method">
+    <div><div class="t">預かった言葉</div><div class="d">言えなかった言葉の重さを読み取る</div></div>
+    <div><div class="t">その裏側の本音</div><div class="d">相手が言葉にしていない本音を視る</div></div>
   </div>
 </section>
+<div class="divider">◆</div>
 <section>
   <h2><span class="en">WHAT YOU GET</span>鑑定で分かること</h2>
   <ul>
@@ -68,6 +79,7 @@
     <li>重さがほどけて流れが動き出す時期と、その時あんたが手放すことになるもの</li>
   </ul>
 </section>
+<div class="divider">◆</div>
 <section>
   <h2><span class="en">SELECTION</span>こういう人だけ、おいで</h2>
   <h3>来ていい人</h3>
@@ -83,6 +95,7 @@
     <li>当たるか当たらないかを試したいだけの人</li>
   </ul>
 </section>
+<div class="divider">◆</div>
 <section>
   <h2><span class="en">3 STEPS</span>登録したあとの流れ</h2>
   <ol class="steps">
@@ -91,6 +104,7 @@
     <li>アタシが視て、鑑定結果を送るわ</li>
   </ol>
 </section>
+<div class="divider">◆</div>
 <section>
   <h2><span class="en">FAQ</span>よくある質問</h2>
   <dl class="faq">
@@ -105,10 +119,10 @@
   </dl>
 </section>
 <div class="cta">
-  <a href="https://line.me/R/ti/p/@825xdwyy">LINEで無料鑑定を受ける</a>
+  <a href="https://line.me/R/ti/p/@825xdwyy">LINEで無料鑑定を受ける　›</a>
   <div class="note">生年月日と悩みを送るだけ・お一人様1回</div>
 </div>
-<footer>藤姐｜オカマの預かり屋</footer>
+<footer>藤姐｜言い残し預り屋</footer>
 </div>
 </body>
 </html>
